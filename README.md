@@ -1,5 +1,9 @@
 # OpenCode Telegram Bot
 
+Disclaimer: This project is an independent implementation and is not affiliated with OpenCode.ai or its creators. It is developed by Ruslan Grinev as an open-source tool to enhance the OpenCode experience.
+
+This is a custom version from the original [grinev/opencode-telegram-bot](https://github.com/grinev/opencode-telegram-bot) repository, modified to better suit my needs. It may contain changes that are not present in the original version. For the official version, please refer to the original repository.
+
 [![npm version](https://img.shields.io/npm/v/@grinev/opencode-telegram-bot)](https://www.npmjs.com/package/@grinev/opencode-telegram-bot)
 [![CI](https://github.com/grinev/opencode-telegram-bot/actions/workflows/ci.yml/badge.svg)](https://github.com/grinev/opencode-telegram-bot/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
